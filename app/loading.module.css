@@ -1,0 +1,8 @@
+.wrapper {
+    flex: 1;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: center;
+}
